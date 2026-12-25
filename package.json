@@ -1,0 +1,24 @@
+{
+  "name": "bastet-project",
+  "version": "1.0.0",
+  "description": "3D modeling project for Bastet (Egyptian goddess with cat features)",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "build": "npm run build:models",
+    "build:models": "node scripts/build-models.js",
+    "viewer": "python scripts/threejs-viewer.py"
+  },
+  "keywords": [
+    "bastet",
+    "3d",
+    "modeling",
+    "egyptian",
+    "cat"
+  ],
+  "author": "Tom Denesyk",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}

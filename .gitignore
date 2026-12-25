@@ -1,0 +1,50 @@
+# Bastet Project - Git Ignore
+
+```
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor directories and files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS files
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# Model files (if not committed)
+*.obj
+*.glb
+*.stl
+*.fbx
+*.blend
+*.sketch
+
+# Build outputs
+dist/
+build/
+output/
+
+# Scratchpad files
+*.tmp
+*.temp
+```
